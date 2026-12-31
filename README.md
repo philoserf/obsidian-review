@@ -2,20 +2,17 @@
 
 ![Status: Archived](https://img.shields.io/badge/Status-Archived-lightgrey.svg)
 
-> **Archived 2026-10-27.** This plugin is retired and no longer maintained. Its one known installation has removed it. 2.6.1 is the final release. The code stays available under the MIT license.
+> **Archived 2026-10-27.** [2.6.1](https://github.com/philoserf/obsidian-review/releases/tag/2.6.1) was the final release. The maintainer removed the only known installation. Maintenance and issue triage have ended.
 
-Randomly review your vault notes and track progress in [Obsidian](https://obsidian.md/). Originally by [Alexander](https://x.com/sashakryzh).
+Review picks random notes from an [Obsidian](https://obsidian.md/) vault and tracks review progress. Originally by [Alexander](https://x.com/sashakryzh).
 
-## You probably shouldn't install this
+## Before using this fork
 
-This is personal tooling, not a general-purpose plugin. It is opinionated in ways that only make sense for one person's workflow:
+This fork was built for one person's workflow. It tracks only whether each note has been reviewed. It has no priorities, ratings, or scheduling.
 
-- **Single user.** The only known installation is the maintainer's. Breaking changes ship without migration paths (see `CHANGELOG.md` — 2.0.0 replaced the snapshot data model entirely, discarding old review data on upgrade).
-- **Fork, not upstream.** This diverged from the original and is not a drop-in replacement. The data model, UI, and internal structure have all changed.
-- **Two states only.** Every markdown file is either reviewed or not reviewed. There is no priority, rating, or scheduling system.
-- **No issue triage for feature requests.** Bugs are welcome; feature requests from other users will almost always be closed as out-of-scope.
+The data model and interface differ from the [original plugin](https://github.com/SashaKryzh/obsidian-vault-review). **Upgrading from 1.x discards previous review progress.** Version [2.0.0](CHANGELOG.md#200) replaced the snapshot format without a migration.
 
-If you want something similar, the code is MIT-licensed — fork it and adapt. Don't expect upstream to accommodate your workflow.
+You can fork and adapt the code under the [MIT license](LICENSE).
 
 ## How It Works
 
@@ -38,7 +35,3 @@ Every markdown file in your vault is either **reviewed** or **not reviewed**. Th
 **Statistics** in the settings panel show eligible files, reviewed count, and completion percentage.
 
 **When changes cannot be saved** — the saved data could not be read, or was written by a newer version of the plugin — the settings panel says so at the top, and nothing is written over your existing review until the cause is cleared.
-
-## Alternatives
-
-- [SashaKryzh/obsidian-vault-review](https://github.com/SashaKryzh/obsidian-vault-review) — the original upstream this fork diverged from.
